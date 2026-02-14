@@ -1,0 +1,78 @@
+<!-- ...existing code... -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WS Code</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>WS Code</h1>
+
+        <div class="toolbar" role="toolbar" aria-label="Main toolbar">
+            <button class="btn primary" id="newFileBtn" title="New file">📝 New</button>
+            <button class="btn" id="openBtn" title="Open file">📂 Open</button>
+            <button class="btn" id="saveBtn" title="Save">💾 Save</button>
+            <button class="btn" id="runBtn" title="Run">▶ Run</button>
+            <button class="btn ghost" id="themeToggle" title="Toggle theme">🌗 Theme</button>
+            <button class="btn" id="settingsBtn" title="Settings">⚙️</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="editor home-panel" aria-labelledby="home-title" style="flex:1 1 720px;">
+            <div class="titlebar">
+                <div class="dots">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                </div>
+                <strong id="home-title">Start</strong>
+            </div>
+
+            <div class="code" style="min-height:240px; display:flex; flex-direction:column; gap:12px; justify-content:center; align-items:flex-start;">
+                <div style="max-width:720px;">
+                    <h2 style="margin:0 0 8px 0; font-size:1.25rem; color:var(--muted)">Create, Edit and Run code — fast.</h2>
+                    <p style="margin:0 0 16px 0; color:rgba(230,240,255,0.9)">Choose an action to get started or open a recent file.</p>
+
+                    <div style="display:flex; gap:10px; flex-wrap:wrap;">
+                        <button class="btn primary" id="startNew">Start a New File</button>
+                        <button class="btn" id="openFolder">Open Folder</button>
+                        <button class="btn ghost" id="importSample">Import Sample</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <aside class="sidebar" aria-labelledby="recent-title">
+            <h3 id="recent-title" style="margin-top:0">Recent</h3>
+            <ul id="recentList" style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px">
+                <li><button class="btn ghost" style="width:100%;text-align:left">project/app.tsx <small style="float:right; color:var(--muted)">2 days ago</small></button></li>
+                <li><button class="btn ghost" style="width:100%;text-align:left">index.html <small style="float:right; color:var(--muted)">1 week ago</small></button></li>
+                <li><button class="btn ghost" style="width:100%;text-align:left">style.css <small style="float:right; color:var(--muted)">3 weeks ago</small></button></li>
+            </ul>
+
+            <div style="height:12px"></div>
+
+            <h4 style="margin:8px 0 6px 0">Quick Templates</h4>
+            <div style="display:flex;flex-direction:column;gap:8px">
+                <button class="btn" id="tplReact">React App</button>
+                <button class="btn" id="tplHtml">Static Site</button>
+                <button class="btn" id="tplNode">Node CLI</button>
+            </div>
+        </aside>
+    </main>
+
+    <footer>
+        <div>WS Code — lightweight web editor</div>
+        <div style="opacity:.8">Built with constructWebsite()</div>
+    </footer>
+
+    <!-- page scripts (keep at end) -->
+    <script src="ts/Caps.ts"></script>
+</body>
+</html>
+<!-- ...existing code... -->
+<!-- ...existing code... -->
